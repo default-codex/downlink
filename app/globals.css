@@ -1,0 +1,278 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: #182238;
+}
+
+.header {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #e8edf4;
+}
+
+.logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.header-label {
+  font-size: 11px;
+  color: #8993a5;
+  letter-spacing: 2px;
+}
+
+.ad-area {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #edf0f5;
+  color: #929baa;
+  border: 1px dashed #cbd2de;
+  gap: 10px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.ad-area span {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.top-ad {
+  width: min(728px, 95%);
+  height: 90px;
+  margin: 25px auto;
+}
+
+.hero {
+  max-width: 850px;
+  margin: 65px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero-icon {
+  width: 75px;
+  height: 75px;
+  margin: auto auto 25px;
+  background: #e8efff;
+  color: #2563eb;
+  display: grid;
+  place-items: center;
+  border-radius: 22px;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  line-height: 1.13;
+  margin: 20px 0;
+  letter-spacing: -2px;
+}
+
+h1 span {
+  color: #2563eb;
+}
+
+.subtitle {
+  color: #718096;
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0 auto 30px;
+}
+
+.download-form {
+  background: white;
+  padding: 10px;
+  border: 1px solid #e0e6ef;
+  border-radius: 14px;
+  display: flex;
+  gap: 10px;
+  box-shadow: 0 10px 35px #1e3a8a0c;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  padding: 0 12px;
+  color: #8a96aa;
+  min-width: 0;
+}
+
+.input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  padding: 14px 0;
+}
+
+.download-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 16px 22px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.download-form button:hover {
+  background: #174bc2;
+  transform: translateY(-1px);
+}
+
+.error {
+  color: #dc2626;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.hint {
+  margin-top: 15px;
+  color: #929baa;
+  font-size: 12px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin-top: 55px;
+  flex-wrap: wrap;
+}
+
+.features div {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.features svg {
+  width: 19px;
+  color: #2563eb;
+}
+
+.middle-ad {
+  width: min(970px, 95%);
+  height: 120px;
+  margin: 50px auto;
+}
+
+.content {
+  max-width: 1050px;
+  margin: 60px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 35px;
+}
+
+.content-main h2 {
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.content-main ol {
+  padding-left: 22px;
+  color: #64748b;
+  line-height: 2.5;
+}
+
+.sidebar-ad {
+  height: 250px;
+}
+
+footer {
+  background: white;
+  border-top: 1px solid #e8edf4;
+  padding: 35px 15px;
+  text-align: center;
+  color: #929baa;
+  font-size: 12px;
+}
+
+.footer-ad {
+  max-width: 728px;
+  height: 90px;
+  margin: 0 auto 30px;
+}
+
+footer p {
+  margin: 10px;
+}
+
+@media (max-width: 650px) {
+  .header {
+    padding: 0 5%;
+  }
+
+  .header-label {
+    font-size: 9px;
+  }
+
+  .hero {
+    margin: 35px auto;
+  }
+
+  .download-form {
+    flex-direction: column;
+  }
+
+  .download-form button {
+    width: 100%;
+  }
+
+  .input-wrapper {
+    padding: 0 8px;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .features {
+    gap: 20px;
+  }
+
+  .sidebar-ad {
+    width: 100%;
+  }
+}
