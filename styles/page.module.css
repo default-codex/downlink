@@ -1,0 +1,308 @@
+.header {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e9edf2;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 23px;
+  font-weight: 800;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.headerLabel,
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.adArea {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  color: #94a3b8;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.adArea span {
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.topAd {
+  width: min(728px, 94%);
+  height: 90px;
+  margin: 25px auto;
+}
+
+.hero {
+  max-width: 850px;
+  margin: 65px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.heroIcon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: #2563eb;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px #2563eb35;
+}
+
+.eyebrow {
+  color: #2563eb;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin: 20px 0;
+  color: #172033;
+}
+
+.hero h1 span {
+  color: #2563eb;
+}
+
+.subtitle {
+  max-width: 570px;
+  margin: 0 auto 32px;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.downloadForm {
+  display: flex;
+  gap: 10px;
+  padding: 9px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 15px 45px #0f172a0d;
+}
+
+.inputWrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  color: #64748b;
+  min-width: 0;
+}
+
+.inputWrapper input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 14px 0;
+  color: #172033;
+  font-size: 14px;
+}
+
+.downloadForm button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 15px 22px;
+  border: none;
+  border-radius: 11px;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.downloadForm button:hover {
+  background: #1d4ed8;
+}
+
+.downloadForm button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.error,
+.success {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 13px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.error {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.success {
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.formActions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.formActions button,
+.formActions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: transparent;
+  color: #2563eb;
+  font-size: 12px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hint {
+  margin-top: 17px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  margin-top: 45px;
+}
+
+.features div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #475569;
+  font-size: 12px;
+}
+
+.features svg {
+  color: #2563eb;
+  width: 19px;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.middleAd {
+  width: min(1000px, 94%);
+  height: 110px;
+  margin: 40px auto;
+}
+
+.content {
+  max-width: 1100px;
+  margin: 65px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 35px;
+}
+
+.contentMain h2 {
+  font-size: 23px;
+  color: #172033;
+}
+
+.contentMain ol {
+  padding-left: 22px;
+  color: #64748b;
+  line-height: 2.5;
+}
+
+.sidebarAd {
+  width: 300px;
+  height: 250px;
+}
+
+.footer {
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 1px solid #e9edf2;
+}
+
+.footerAd {
+  width: min(728px, 100%);
+  height: 90px;
+  margin: 0 auto 30px;
+}
+
+.footer p {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .header {
+    padding: 0 18px;
+  }
+
+  .headerLabel {
+    display: none;
+  }
+
+  .downloadForm {
+    flex-direction: column;
+  }
+
+  .downloadForm button {
+    width: 100%;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebarAd {
+    width: 100%;
+  }
+
+  .features {
+    gap: 18px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero {
+    margin: 40px auto;
+  }
+}

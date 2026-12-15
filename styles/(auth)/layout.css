@@ -1,0 +1,18 @@
+.auth-layout {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2e1065 0%, #020617 55%, #0f172a 100%);
+}
+
+.auth-layout > * {
+  user-select: none;
+}
+
+.frame-layout {
+  width: 500px;
+  min-height: 200px;
+  padding: 20px 10px;
+}

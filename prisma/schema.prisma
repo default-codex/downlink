@@ -1,0 +1,30 @@
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+
+model Advertisement {
+  id          String   @id @default(cuid())
+  name        String
+  type        String
+  position    String
+  content     String?
+  imageUrl    String?
+  targetUrl   String?
+  enabled     Boolean  @default(false)
+  priority    Int      @default(0)
+  startAt     DateTime?
+  endAt       DateTime?
+  impressions Int      @default(0)
+  clicks      Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([position, enabled])
+}
